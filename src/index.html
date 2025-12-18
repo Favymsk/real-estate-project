@@ -1,0 +1,108 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Metal&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+</head>
+<body class="top-0 bottom-0 overflow-hidden">
+  <div id="Root">
+      <!-- Main background section -->
+      <div
+        id="main"
+        class="h-screen bg-[url('/src/images/house1.jpg')] bg-cover bg-center bg-no-repeat relative"
+      >
+        <!-- Dark overlay -->
+        <div class="absolute inset-0 bg-black/60"></div>
+
+        <!-- Navbar -->
+        <nav
+          class="absolute top-6 left-1/2 transform -translate-x-1/2 flex items-center justify-between w-11/12 max-w-7xl h-14 px-6 bg-black bg-opacity-80 text-white"
+        >
+          <!-- Logo -->
+          <div class="flex-shrink-0">
+            <img src="/src/images/logo.png" alt="Logo" class="w-[90px]" />
+          </div>
+
+          <!-- Right-side menu (links + divider + contact) -->
+          <div class="flex items-center gap-4">
+            <!-- Links -->
+            <ul class="hidden md:flex text-[10px] uppercase gap-6">
+              <li class="relative group">
+                <a
+                  href="#"
+                  class="hover:text-white text-[rgb(156,163,175)] transition-colors duration-300"
+                  >HOME</a
+                >
+                <!-- Slick golden underline -->
+                <span
+                  class="absolute left-0 -bottom-1 w-0 h-[1px] bg-yellow-500 transition-all duration-300 group-hover:w-full"
+                ></span>
+              </li>
+              <li class="relative group">
+                <a
+                  href="#"
+                  class="hover:text-white text-[rgb(156,163,175)] transition-colors duration-300"
+                  >SERVICES</a
+                >
+                <span
+                  class="absolute left-0 -bottom-1 w-0 h-[1px] bg-yellow-500 transition-all duration-300 group-hover:w-full"
+                ></span>
+              </li>
+              <li class="relative group">
+                <a
+                  href="#"
+                  class="hover:text-white text-[rgb(156,163,175)] transition-colors duration-300"
+                  >ABOUT</a
+                >
+                <span
+                  class="absolute left-0 -bottom-1 w-0 h-[1px] bg-[#9f7d32] transition-all duration-300 group-hover:w-full"
+                ></span>
+              </li>
+            </ul>
+
+            <!-- Divider line -->
+            <div class="bg-gray-900 h-4 w-px ml-[60px] mr-[6px]"></div>
+
+            <!-- Contact -->
+            <div
+              class="text-[10px] text-[#C49A3D] cursor-pointer font-[Outfit,sans-serif] uppercase mr-[30px] transition-colors duration-300 hover:text-white"
+            >
+              CONTACT us
+            </div>
+          </div>
+        </nav>
+
+        <!-- Left-aligned content: horizontal line + text -->
+        <div
+          class="absolute top-1/2 left-[-75px] md:left-6 transform -translate-y-1/2 flex items-center gap-4"
+        >
+          <!-- Horizontal line -->
+          <div class="bg-[#C49A3D] h-px w-10 ml-[100px]"></div>
+
+          <!-- Gold text -->
+          <h1
+            class="text-[#C49A3D] text-[10px] font-[Outfit,sans-serif] uppercase "
+          > 
+            Premium Property Management 
+
+          </h1>
+
+         <div class="absolute top-8 left-[-75px] md:left-25">
+          <p class="text-white text-4xl md:text-5xl font-[Cormorant_Garamond,serif] whitespace-nowrap">Seamless Operations <br> for <br>
+             <span class="italic text-[#9CA3AF]">Properties & Businesses.</span></p>
+
+             <button class="text-white mt-5 border border-gray-500 text-[10px] font-[Outfit,sans-serif] py-2 px-8 hover:border-white transition-all duration-300
+             cursor-pointer">START <span class="ml-0.5 mr-0.5"> YOUR</span> JOURNEY</button>
+         </div>
+        </div>
+      </div>
+    </div>
+</body>
+</html>
